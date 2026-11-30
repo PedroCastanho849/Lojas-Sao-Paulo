@@ -1,0 +1,129 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+strong {
+    color: red;
+}
+h1 {
+    color: red;
+}
+h2 {
+    color: red;
+}
+.cabecalho {
+    display: flex;
+    justify-content: space-between;
+    padding: 40px;
+    font-family: system-ui, sans-serif;
+    background-color: black;
+    color: white;
+    align-items: center;
+    position: sticky;
+    top: 0;
+}
+#titulo {
+    font-size: 40px;
+    color: white;
+}
+.cabecalho a {
+    text-decoration: none;
+    padding: 20px;
+    color: white;
+    font-size: 25px;
+}
+.cabecalho a:hover {
+    color: red;
+}
+#inicio {
+    padding: 20px;
+    text-align: center;
+}
+#inicio h1 {
+    padding: 20px;
+    font-size: 40px;
+    font-family: system-ui, sans-serif;
+}
+#inicio p {
+    padding: 5px;
+    font-size: 17px;
+    font-family: system-ui, sans-serif;
+}
+#inicio img {
+    padding: 68px;
+}
+#sobre {
+    padding: 20px;
+    text-align: center;
+}
+#sobre h1 {
+    padding: 20px;
+    font-size: 40px;
+    font-family: system-ui, sans-serif;
+}
+#sobre h2 {
+    padding: 20px;
+    font-size: 25px;
+    font-family: system-ui, sans-serif;
+}
+#sobre p {
+    padding: 5px;
+    font-size: 17px;
+    font-family: system-ui, sans-serif;
+}
+#sobre li {
+    padding: 5px;
+    font-size: 17px;
+    font-family: system-ui, sans-serif;
+    list-style: none;
+}
+#contato {
+    padding: 20px;
+    text-align: center;
+}
+#contato h1 {
+    padding: 20px;
+    font-size: 40px;
+    font-family: system-ui, sans-serif;
+}
+#statusContato {
+    padding: 5px;
+    font-size: 17px;
+    font-family: system-ui, sans-serif;
+    color: green;
+}
+#contato textarea {
+    padding: 10px;
+    font-size: 15px;
+    font-family: system-ui, sans-serif;
+    box-shadow: none;
+    width: 500px;
+    height: 200px;
+}
+#contato button {
+    padding: 10px;
+    font-size: 25px;
+    font-family: system-ui, sans-serif;
+    color: red;
+    background-color: white;
+    border: 2px solid black;
+    width: 100px;
+    transition: 0.3s ease;
+}
+#contato button:hover {
+    background-color: rgb(255, 134, 134);
+    color: black;
+}
+#contato button:active {
+    font-size: 20px;
+    width: 90px;
+}
+.rodape {
+    background-color: #1f2937;
+    color: #9ca3af;
+    padding-top: 40px;
+    border-top: 1px solid #374151;
+    text-align: center;
+    padding: 16px 20px;
+    font-size: 0.9rem;
+}
