@@ -1,1 +1,3 @@
-# Lojas-S-o-Paulo
+# Lojas São Paulo
+
+Um web site de demonstração
